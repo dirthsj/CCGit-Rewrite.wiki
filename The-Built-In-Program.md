@@ -6,7 +6,7 @@ It currently supports:
 
 `git clone <url>` -- see [[Cloning a Repository]] for more information.
 
-`git commit <message>`
+`git commit <message>` -- [function](https://github.com/KingofGamesYami/CCGit-Rewrite/wiki/Repository-Handle#repocommit-message-)
 
 `git init` -- see [[Creating a Repository]] for more information.
 
