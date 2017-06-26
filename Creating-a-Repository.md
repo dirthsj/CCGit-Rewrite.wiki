@@ -1,4 +1,4 @@
-### git init
+### > git init
 Creates a repository in the current working directory (returned by `shell.dir()`).
 
 ### ccgit.init( dir )
